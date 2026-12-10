@@ -14,7 +14,7 @@ Site de uma ONG de adoção de animais feito para o trabalho final do Senac, usa
 - Font Awesome (ícones)
 
 ## Como ver o site
-Abrir o arquivo index.html no navegador ou acessar pelo GitHub Pages.
+Abrir o arquivo index.html no navegador
 
 ## Créditos das fotos (Unsplash)
 As fotos ficam na pasta `img/`. Todas são do [Unsplash](https://unsplash.com) e usadas sob a Unsplash License.
